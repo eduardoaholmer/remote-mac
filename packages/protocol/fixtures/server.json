@@ -1,0 +1,27 @@
+{
+  "valid": [
+    { "version": 1, "type": "auth.challenge", "requestId": "s1", "payload": { "nonce": "bm9uY2U" } },
+    { "version": 1, "type": "pair.accepted", "requestId": "r1", "payload": { "deviceId": "3F2504E0-4F89-41D3-9A0C-0305E82C3301", "token": "dG9rZW4" } },
+    { "version": 1, "type": "auth.accepted", "requestId": "r2", "payload": { "macName": "Mac", "capabilities": ["input.mouse"] } },
+    { "version": 1, "type": "system.status", "requestId": "r4", "payload": { "macName": "Mac", "battery": { "level": 80, "charging": true }, "wifi": "connected", "uptimeSeconds": 3600, "permissions": { "accessibility": false, "screenRecording": false } } },
+    { "version": 1, "type": "heartbeat.pong", "requestId": "r3", "payload": {} },
+    { "version": 1, "type": "error", "requestId": "r5", "payload": { "code": "rate_limited", "message": "Mensagens demais em pouco tempo." } },
+    { "version": 1, "type": "control.state", "requestId": "s2", "payload": { "state": "unconfigured" } },
+    { "version": 1, "type": "control.state", "requestId": "s3", "payload": { "state": "enrolling", "challenge": "bm9uY2U" } },
+    { "version": 1, "type": "control.state", "requestId": "s4", "payload": { "state": "locked", "challenge": "bm9uY2U", "credentialId": "aWQ" } },
+    { "version": 1, "type": "control.state", "requestId": "s5", "payload": { "state": "unlocked", "grant": "dG9rZW4" } },
+    { "version": 1, "type": "device.capabilities", "requestId": "s6", "payload": { "capabilities": ["input.keyboard", "input.mouse"] } },
+    { "version": 1, "type": "screen.format", "requestId": "s7", "payload": { "codec": "avc1.640028", "description": "YXZjQw", "width": 1920, "height": 1248, "displayWidth": 1470 } },
+    { "version": 1, "type": "screen.stats", "requestId": "s8", "payload": { "framesPerSecond": 30, "kilobitsPerSecond": 2100, "delayMs": 64, "worstDelayMs": 120 } },
+    { "version": 1, "type": "terminal.opened", "requestId": "s9", "payload": { "resumed": true, "historyBytes": 4096 } },
+    { "version": 1, "type": "terminal.ended", "requestId": "s10", "payload": { "reason": "idle" } },
+    { "version": 1, "type": "sound.state", "requestId": "s11", "payload": { "volume": 0.5, "isMuted": false, "output": "Alto-falantes", "media": { "app": "Música", "title": "Canção", "artist": "Alguém", "isPlaying": true } } },
+    { "version": 1, "type": "sound.state", "requestId": "s12", "payload": {} },
+    { "version": 1, "type": "apps.running", "requestId": "s13", "payload": { "apps": [{ "id": "com.apple.Notes", "name": "Notas" }], "activeId": "com.apple.Notes" } },
+    { "version": 1, "type": "apps.installed", "requestId": "s14", "payload": { "apps": [{ "id": "com.apple.Notes", "name": "Notas" }] } },
+    { "version": 1, "type": "apps.icon", "requestId": "s15", "payload": { "png": "cG5n" } },
+    { "version": 1, "type": "files.entries", "requestId": "s16", "payload": { "entries": [{ "name": "olá.txt", "kind": "file", "size": 12, "modified": 1798000000, "inCloud": false }], "isPartial": false } },
+    { "version": 1, "type": "files.opened", "requestId": "s17", "payload": { "id": 7, "name": "olá.txt", "size": 12, "type": "text/plain" } },
+    { "version": 1, "type": "done", "requestId": "s18", "payload": {} }
+  ]
+}

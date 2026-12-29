@@ -1,0 +1,20 @@
+node_modules/
+dist/
+dev-dist/
+coverage/
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Swift
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+
+# Certificados locais
+*.pem
+*.key
+*.p12
